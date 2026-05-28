@@ -1,0 +1,12 @@
+q0
+q_accept
+q0 a X q1 R
+q1 a a q1 R
+q1 Y Y q1 R
+q1 b Y q2 L
+q2 a a q2 L
+q2 Y Y q2 L
+q2 X X q0 R
+q0 Y Y q3 R
+q3 Y Y q3 R
+q3 B B q_accept S
